@@ -1,0 +1,10 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_brown">#3E2723</color>
+    <color name="light_brown">#8D6E63</color>
+    <color name="bg_gray">#F5F5F5</color>
+    <color name="coffee_dark">#3E2723</color>
+    <color name="coffee_light">#8D6E63</color>
+    <color name="bg_main">#F8F8F8</color>
+</resources>

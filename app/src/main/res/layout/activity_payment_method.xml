@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:orientation="vertical">
+
+    <!-- TOP BAR -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:background="@color/white"
+        android:elevation="3dp"
+        android:paddingHorizontal="16dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_back"
+            app:tint="@color/coffee_dark" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Phương thức thanh toán"
+            android:textColor="@color/coffee_dark"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- LIST -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <!-- Tiền mặt -->
+        <LinearLayout
+            android:id="@+id/rowCash"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp">
+
+            <FrameLayout
+                android:layout_width="44dp"
+                android:layout_height="44dp">
+                <View android:id="@+id/bgCash"
+                    android:layout_width="44dp" android:layout_height="44dp" />
+                <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:text="₫"
+                    android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold" />
+            </FrameLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Thanh toán tiền mặt"
+                    android:textColor="#212121" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Thanh toán khi nhận hàng"
+                    android:textColor="#9E9E9E" android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/checkCash"
+                android:layout_width="24dp" android:layout_height="24dp"
+                android:gravity="center" android:text="✔"
+                android:textColor="#4CAF50" android:textSize="18sp" android:textStyle="bold"
+                android:visibility="invisible" />
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginHorizontal="16dp" android:background="#F0F0F0" />
+
+        <!-- Credit/Debit Card -->
+        <LinearLayout
+            android:id="@+id/rowCard"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp">
+
+            <FrameLayout android:layout_width="44dp" android:layout_height="44dp">
+                <View android:id="@+id/bgCard"
+                    android:layout_width="44dp" android:layout_height="44dp" />
+                <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:text="▣"
+                    android:textColor="@color/white" android:textSize="20sp" />
+            </FrameLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Credit or debit card"
+                    android:textColor="#212121" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Thẻ Visa hoặc Mastercard"
+                    android:textColor="#9E9E9E" android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/checkCard"
+                android:layout_width="24dp" android:layout_height="24dp"
+                android:gravity="center" android:text="✔"
+                android:textColor="#4CAF50" android:textSize="18sp" android:textStyle="bold"
+                android:visibility="invisible" />
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginHorizontal="16dp" android:background="#F0F0F0" />
+
+        <!-- Chuyển khoản -->
+        <LinearLayout
+            android:id="@+id/rowBank"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp">
+
+            <FrameLayout android:layout_width="44dp" android:layout_height="44dp">
+                <View android:id="@+id/bgBank"
+                    android:layout_width="44dp" android:layout_height="44dp" />
+                <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:text="⇌"
+                    android:textColor="@color/white" android:textSize="22sp" android:textStyle="bold" />
+            </FrameLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Chuyển khoản ngân hàng"
+                    android:textColor="#212121" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Tự động xác nhận"
+                    android:textColor="#9E9E9E" android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/checkBank"
+                android:layout_width="24dp" android:layout_height="24dp"
+                android:gravity="center" android:text="✔"
+                android:textColor="#4CAF50" android:textSize="18sp" android:textStyle="bold"
+                android:visibility="invisible" />
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginHorizontal="16dp" android:background="#F0F0F0" />
+
+        <!-- ZaloPay -->
+        <LinearLayout
+            android:id="@+id/rowZalo"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp">
+
+            <FrameLayout android:layout_width="44dp" android:layout_height="44dp">
+                <View android:id="@+id/bgZalo"
+                    android:layout_width="44dp" android:layout_height="44dp" />
+                <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:text="Z"
+                    android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold" />
+            </FrameLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="ZaloPay"
+                    android:textColor="#212121" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Tự động xác nhận"
+                    android:textColor="#9E9E9E" android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/checkZalo"
+                android:layout_width="24dp" android:layout_height="24dp"
+                android:gravity="center" android:text="✔"
+                android:textColor="#4CAF50" android:textSize="18sp" android:textStyle="bold"
+                android:visibility="invisible" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

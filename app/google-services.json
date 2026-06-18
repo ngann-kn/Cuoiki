@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "419490005533",
+    "project_id": "cafemanagement-ceb2d",
+    "storage_bucket": "cafemanagement-ceb2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419490005533:android:221e0e307dfa0b865cfcf4",
+        "android_client_info": {
+          "package_name": "com.example.cafemanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVB93jfh777EL3kcHwqaBoQ8PyxdOXq58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
